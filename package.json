@@ -1,0 +1,23 @@
+{
+  "name": "vscode-setup",
+  "version": "1.0.0",
+  "description": "test project",
+  "keywords": [
+    "test",
+    "neto"
+  ],
+  "license": "ISC",
+  "author": "Aleksandr Logvinenko",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "cypress": "^15.5.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^16.5.0"
+  }
+}
